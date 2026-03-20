@@ -1,0 +1,13 @@
+my_project:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: co17141.ap-southeast-1
+      user: JOBIN
+      password: jobin
+      role: ACCOUNTADMIN
+      warehouse: COMPUTE_WH
+      database: TEST_DB
+      schema: PUBLIC
+      threads: 1
